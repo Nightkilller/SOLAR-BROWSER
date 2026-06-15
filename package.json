@@ -1,0 +1,7 @@
+{
+  "name": "solar-browser-build",
+  "version": "1.0.0",
+  "scripts": {
+    "pub-get": "HOME=/Users/adityagupta/Desktop/Solar/.home PUB_CACHE=/Users/adityagupta/Desktop/Solar/.home/.pub-cache /Users/adityagupta/Desktop/Solar/.flutter-sdk/bin/flutter pub get"
+  }
+}
